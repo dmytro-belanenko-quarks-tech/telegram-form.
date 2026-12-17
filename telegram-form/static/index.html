@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f5">
+  <title>Надіслати повідомлення</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="panel">
+      <div class="eyebrow">TELEGRAM CHANNEL</div>
+      <h1>Поділитися думкою</h1>
+      <p class="intro">Напишіть повідомлення — після надсилання воно з'явиться в Telegram-каналі.</p>
+      <form id="message-form">
+        <label class="sr-only" for="message">Ваше повідомлення</label>
+        <textarea id="message" name="message" maxlength="4000"
+          placeholder="Введіть текст повідомлення..." required></textarea>
+        <div class="meta">
+          <span id="counter">0 / 4000</span>
+          <span>Публікація без імені</span>
+        </div>
+        <div class="trap" aria-hidden="true">
+          <label for="website">Не заповнюйте це поле</label>
+          <input id="website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <button id="submit" type="submit">Надіслати повідомлення <span aria-hidden="true">→</span></button>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="footnote">Не додавайте особисті або конфіденційні дані.</p>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
